@@ -9,6 +9,8 @@ import datetime as dt
 import json
 from pathlib import Path
 
+import requests
+
 ROOT = Path(__file__).resolve().parent
 SNAPS = ROOT / "data" / "snapshots"
 
@@ -42,6 +44,24 @@ def traffic_7d(w, kind, start):
     vals = [n for g in w["github"] for d, n in (g.get(f"traffic_{kind}_daily") or {}).items()
             if d >= start.isoformat()]
     return sum(vals) if any(g.get(f"traffic_{kind}_daily") is not None for g in w["github"]) else None
+
+
+def cite_link(x):
+    """Markdown link for a citing work, titled via DOI content negotiation."""
+    if x.startswith("http"):
+        return f"[{x}]({x})"
+    url = f"https://doi.org/{x}"
+    try:
+        j = requests.get(url, timeout=30,
+                         headers={"Accept": "application/vnd.citationstyles.csl+json"}).json()
+        title = j.get("title")
+        title = (title[0] if title else None) if isinstance(title, list) else title
+        venue = j.get("container-title") or j.get("publisher")
+        venue = (venue[0] if venue else None) if isinstance(venue, list) else venue
+        label = f"{title} ({venue})" if title and venue else title or x
+    except Exception:
+        label = x
+    return f"[{label}]({url})"
 
 
 def delta(new, old):
@@ -79,9 +99,14 @@ def main():
         L.append("- Baseline week. New citations will be listed from next week.")
     elif not new_cites:
         L.append("- None this week.")
+    # One line per citing paper and Prism work (version DOIs of a paper share a title).
+    seen = {}
     for wid, i in new_cites:
-        tag = "self" if i["self"] else "EXTERNAL"
-        L.append(f"- [{tag}] {i['work']} {i['rel']} {i['target']} ({wid})")
+        link = cite_link(i["work"])
+        seen.setdefault((link.split("](")[0], wid), (i["self"], link, i["rel"]))
+    for (_, wid), (is_self, link, rel) in sorted(seen.items(), key=lambda kv: kv[1][0]):
+        tag = "self" if is_self else "EXTERNAL"
+        L.append(f"- **{tag}**: {link}, {rel} {wid}")
     L.append("")
 
     for wid, w in cur.items():

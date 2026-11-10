@@ -299,7 +299,8 @@ def write_report(snap):
                     L.append(f"  - {k}: {fmt(v)}")
             for it in w[cat].get("items", []):
                 tag = "self" if it["self"] else "EXTERNAL"
-                L.append(f"  - [{tag}] {it['work']} {it['rel']} {it['target']} ({it['source']}, {it['date']})")
+                link = it["work"] if it["work"].startswith("http") else f"https://doi.org/{it['work']}"
+                L.append(f"  - [{tag}] [{it['work']}]({link}) {it['rel']} {it['target']} ({it['source']}, {it['date']})")
         if w["github"]:
             L.append("- **GitHub repos**")
             for g in w["github"]:
