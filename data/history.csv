@@ -20,12 +20,12 @@ date,work,category,metric,value
 2026-11-10,mac1-east-west,engagement,zenodo_unique_views,316
 2026-11-10,mac1-east-west,engagement,github_stars,2
 2026-11-10,mac1-east-west,engagement,github_watchers,0
-2026-11-10,mac1-east-west,engagement,github_views_14d,90
+2026-11-10,mac1-east-west,engagement,github_views_14d,
 2026-11-10,mac1-east-west,reuse,external_data_software_citations,0
 2026-11-10,mac1-east-west,reuse,datacite_downloads,0
 2026-11-10,mac1-east-west,reuse,zenodo_unique_downloads,39
 2026-11-10,mac1-east-west,reuse,github_forks,0
-2026-11-10,mac1-east-west,reuse,github_clones_14d,268
+2026-11-10,mac1-east-west,reuse,github_clones_14d,
 2026-11-10,mac1-east-west,reuse,github_release_downloads,0
 2026-11-10,bulk-solvent,mentions,external_citations,0
 2026-11-10,bulk-solvent,mentions,self_citations,0
@@ -48,10 +48,10 @@ date,work,category,metric,value
 2026-11-10,sampleworks,engagement,zenodo_unique_views,242
 2026-11-10,sampleworks,engagement,github_stars,30
 2026-11-10,sampleworks,engagement,github_watchers,1
-2026-11-10,sampleworks,engagement,github_views_14d,2160
+2026-11-10,sampleworks,engagement,github_views_14d,
 2026-11-10,sampleworks,reuse,external_data_software_citations,0
 2026-11-10,sampleworks,reuse,datacite_downloads,0
 2026-11-10,sampleworks,reuse,zenodo_unique_downloads,240
 2026-11-10,sampleworks,reuse,github_forks,13
-2026-11-10,sampleworks,reuse,github_clones_14d,5878
+2026-11-10,sampleworks,reuse,github_clones_14d,
 2026-11-10,sampleworks,reuse,github_release_downloads,81
