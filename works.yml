@@ -1,0 +1,45 @@
+# Registry of Prism research outputs to track.
+# One entry per publication. List the GitHub repos and Zenodo records that belong to it.
+#   github: "owner/repo"
+#   zenodo: concept DOI (the "all versions" DOI), so stats cover every version.
+# Version DOIs of each publication are discovered automatically from DataCite.
+
+project: Prism
+
+works:
+  - id: qfit-at-scale
+    doi: 10.82153/pff0-ck46
+    github:
+      - ExcitedStates/qfit-3.0
+    zenodo:
+      - 10.5281/zenodo.20801852   # qFit Multiconformer PDB Models (dataset)
+
+  - id: mac1-east-west
+    doi: 10.82153/hrpy-t681
+    github:
+      - prism-science/diffuse-analysis-mac1-east-west
+      - prism-science/diffuse-processing-mac1-east-west
+      - prism-science/diffuse-data-pub-mac1-east-west
+      - prism-science/diffuse-data-pub-mac1-suboptimal
+      - prism-science/logbook
+    zenodo:
+      - 10.5281/zenodo.23487401   # diffuse-analysis-mac1-east-west
+      - 10.5281/zenodo.23487517   # diffuse-processing-mac1-east-west
+      - 10.5281/zenodo.23487904   # diffuse-data-pub-mac1-east-west
+      - 10.5281/zenodo.23487927   # diffuse-data-pub-mac1-suboptimal
+      - 10.5281/zenodo.17351307   # logbook
+
+  - id: bulk-solvent
+    doi: 10.82153/2me0-hd96
+    github:
+      - jmholton/phenix_user_solvent
+    zenodo: []
+
+  - id: sampleworks
+    doi: 10.82153/jkxj-tw08
+    github:
+      - prism-science/sampleworks   # formerly diff-use/sampleworks
+      - prism-science/sampleworks_datasets
+      - prism-science/synthetic_sampleworks
+    zenodo:
+      - 10.5281/zenodo.20584988   # design doc, code archive, and output results

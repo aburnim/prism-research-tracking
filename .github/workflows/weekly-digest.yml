@@ -1,0 +1,50 @@
+name: Weekly digest
+
+on:
+  schedule:
+    - cron: "0 14 * * 1"   # Mondays 14:00 UTC (6 or 7 am Pacific)
+  workflow_dispatch:        # allow manual runs from the Actions tab
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests pyyaml
+
+      - name: Take snapshot
+        env:
+          # Personal access token with read access to the tracked repos (for traffic stats).
+          # Falls back to the workflow token, which only sees public data.
+          GITHUB_TOKEN: ${{ secrets.TRACKER_TOKEN || github.token }}
+        run: python track.py
+
+      - name: Build digest
+        id: digest
+        run: echo "path=$(python digest.py)" >> "$GITHUB_OUTPUT"
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data report.md
+          git commit -m "Weekly snapshot $(date -u +%F)" || echo "No changes"
+          git push
+
+      - name: Open digest issue (GitHub emails the assignee)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Prism research digest: week ending $(date -u +%F)" \
+            --body-file "${{ steps.digest.outputs.path }}" \
+            --assignee "${{ github.repository_owner }}"
