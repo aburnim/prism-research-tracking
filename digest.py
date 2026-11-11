@@ -64,6 +64,47 @@ def cite_link(x):
     return f"[{label}]({url})"
 
 
+def find_link(src, post_url):
+    """Best link for a referring source: exact page, or a search that finds the post."""
+    from urllib.parse import quote
+    bare = post_url.split("//", 1)[1]
+    return {
+        "linkedin.com": f"https://www.linkedin.com/search/results/content/?keywords={quote(post_url)}",
+        "x.com": f"https://x.com/search?q={quote('url:' + bare)}&f=live",
+        "bsky.app": f"https://bsky.app/search?q={quote(bare)}",
+        "reddit.com": f"https://www.reddit.com/search/?q={quote('url:' + bare)}",
+        "news.ycombinator.com": f"https://hn.algolia.com/?query={quote(bare)}",
+    }.get(src, None if src.startswith(("utm:", "search")) or "." not in src else f"https://{src}")
+
+
+def blog_section(today):
+    path = ROOT / "data" / "blog" / f"{today}.json"
+    if not path.exists():
+        return []
+    b = json.loads(path.read_text())
+    L = ["BLOG POSTS (prismscience.org/research)",
+         f"Whole site, last 7 days: {b['site']['pageviews']} page views, {b['site']['visitors']} visitors", "",
+         "New referring sites (first time this site sent visitors to the post)"]
+    new = [(p, s) for p in b["posts"].values() for s in p["new_referrers"]]
+    if not new:
+        L.append("- None this week.")
+    for p, s in new:
+        r = p["referrers"][s]
+        links = [f"[{u}]({u})" for u in r["urls"]]
+        if not links and (fl := find_link(s, p["url"])):
+            links = [f"[{s if fl == f'https://{s}' else 'find the post'}]({fl})"]
+        L.append(f"- [{p['title']}]({p['url']}): **{s}**, {r['count']} visit{'s' if r['count'] != 1 else ''}"
+                 + (f" ({', '.join(links)})" if links else ""))
+    L += ["", "Most-read posts this week"]
+    top = sorted((p for p in b["posts"].values() if p["views"]), key=lambda p: -p["views"])[:10]
+    for p in top:
+        ch = "" if p["views_prev_week"] is None else f", {p['views'] - p['views_prev_week']:+d} vs last week"
+        src = ", ".join(f"{s} {r['count']}" for s, r in list(p["referrers"].items())[:4])
+        L.append(f"- [{p['title']}]({p['url']}): {p['views']} views, {p['visitors']} visitors{ch}"
+                 + (f". From: {src}" if src else ""))
+    return L + [""]
+
+
 def delta(new, old):
     if new is None:
         return "n/a"
@@ -122,6 +163,7 @@ def main():
                 L.append(f"- GitHub {kind}, last {args.days} days: {v}")
         L.append("")
 
+    L += blog_section(today)
     L.append("Totals are cumulative; the number in brackets is the change this week. "
              "GitHub views and clones only cover repos Prism can administer.")
     out = ROOT / "data" / "digests"
