@@ -5,7 +5,7 @@ Snapshot: 2026-11-11
 | Work | Ext. citations | Self citations | Zenodo unique views | GitHub stars | Zenodo unique downloads | GitHub forks | GitHub clones (14d) |
 |---|---|---|---|---|---|---|---|
 | [qfit-at-scale](https://doi.org/10.82153/pff0-ck46) | 0 | 3 | 340 | 61 | 101 | 17 | n/a |
-| [mac1-east-west](https://doi.org/10.82153/hrpy-t681) | 0 | 0 | 316 | 2 | 39 | 0 | n/a |
+| [mac1-east-west](https://doi.org/10.82153/hrpy-t681) | 0 | 0 | 317 | 2 | 39 | 0 | n/a |
 | [bulk-solvent](https://doi.org/10.82153/2me0-hd96) | 0 | 0 | n/a | 0 | n/a | 0 | n/a |
 | [sampleworks](https://doi.org/10.82153/jkxj-tw08) | 0 | 3 | 242 | 30 | 240 | 13 | n/a |
 
@@ -46,7 +46,7 @@ Snapshot: 2026-11-11
   - datacite_citationCount: 0
 - **Engagement**
   - datacite_views: 0
-  - zenodo_unique_views: 316
+  - zenodo_unique_views: 317
   - github_stars: 2
   - github_watchers: 0
   - github_views_14d: n/a
@@ -66,7 +66,7 @@ Snapshot: 2026-11-11
 - **Zenodo records**
   - prism-science/diffuse-analysis-mac1-east-west: v0.1.0: unique views 25, unique downloads 1
   - prism-science/diffuse-processing-mac1-east-west: v0.1.0: unique views 24, unique downloads 1
-  - prism-science/diffuse-data-pub-mac1-east-west: v0.1.0: unique views 26, unique downloads 4
+  - prism-science/diffuse-data-pub-mac1-east-west: v0.1.0: unique views 27, unique downloads 4
   - prism-science/diffuse-data-pub-mac1-suboptimal: v0.1.0: unique views 22, unique downloads 4
   - diff-use/logbook: June 29, 2026: unique views 219, unique downloads 29
 - **Metadata gaps** (tracked here but not in the DOI's DataCite related identifiers)

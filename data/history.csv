@@ -73,7 +73,7 @@ date,work,category,metric,value
 2026-11-11,mac1-east-west,mentions,self_citations,0
 2026-11-11,mac1-east-west,mentions,datacite_citationCount,0
 2026-11-11,mac1-east-west,engagement,datacite_views,0
-2026-11-11,mac1-east-west,engagement,zenodo_unique_views,316
+2026-11-11,mac1-east-west,engagement,zenodo_unique_views,317
 2026-11-11,mac1-east-west,engagement,github_stars,2
 2026-11-11,mac1-east-west,engagement,github_watchers,0
 2026-11-11,mac1-east-west,engagement,github_views_14d,

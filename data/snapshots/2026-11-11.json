@@ -99,7 +99,7 @@
       },
       "engagement": {
         "datacite_views": 0,
-        "zenodo_unique_views": 316,
+        "zenodo_unique_views": 317,
         "github_stars": 2,
         "github_watchers": 0,
         "github_views_14d": null
@@ -139,8 +139,8 @@
           "latest_doi": "10.5281/zenodo.23487905",
           "title": "prism-science/diffuse-data-pub-mac1-east-west: v0.1.0",
           "type": "software",
-          "views": 26,
-          "unique_views": 26,
+          "views": 27,
+          "unique_views": 27,
           "downloads": 4,
           "unique_downloads": 4
         },
