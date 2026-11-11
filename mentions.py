@@ -55,16 +55,20 @@ def gh_headers():
 
 
 def gh_search(kind, q, h):
+    """Search results; raises if GitHub keeps refusing, so the source counts as failed."""
     items = []
     for page in range(1, 11):
-        r = requests.get(f"https://api.github.com/search/{kind}", headers=h, timeout=60,
-                         params={"q": q, "per_page": 100, "page": page})
-        if r.status_code == 403 and "rate limit" in r.text.lower():
-            time.sleep(60)
-            continue
+        for attempt in range(4):
+            r = requests.get(f"https://api.github.com/search/{kind}", headers=h, timeout=60,
+                             params={"q": q, "per_page": 100, "page": page})
+            limited = r.status_code == 429 or (r.status_code == 403 and "rate limit" in r.text.lower())
+            if not limited:
+                break
+            wait = int(r.headers.get("Retry-After") or 0) or 30 * (attempt + 1)
+            print(f"  GitHub {kind} search rate-limited, waiting {wait}s", file=sys.stderr)
+            time.sleep(wait)
         if r.status_code != 200:
-            print(f"  ! GitHub {kind} search: HTTP {r.status_code}", file=sys.stderr)
-            break
+            raise RuntimeError(f"GitHub {kind} search: HTTP {r.status_code}")
         batch = r.json().get("items", [])
         items += batch
         if len(batch) < 100:
@@ -140,7 +144,8 @@ def hacker_news(host, prefix):
     for tag in ("story", "comment"):
         r = requests.get("https://hn.algolia.com/api/v1/search", timeout=60,
                          params={"query": host, "tags": tag, "hitsPerPage": 100})
-        for hit in r.json().get("hits", []) if r.status_code == 200 else []:
+        r.raise_for_status()
+        for hit in r.json().get("hits", []):
             text = f"{hit.get('url')} {hit.get('comment_text')} {hit.get('story_text')}"
             for post in slugs_in(text, host, prefix):
                 out.append({"post": post, "source": "Hacker News",
@@ -155,7 +160,8 @@ def wikipedia(host, prefix):
         r = requests.get("https://en.wikipedia.org/w/api.php", headers=UA, timeout=60,
                          params={"action": "query", "list": "exturlusage", "format": "json",
                                  "euquery": host + prefix, "euprotocol": proto, "eulimit": 500})
-        for x in r.json().get("query", {}).get("exturlusage", []) if r.status_code == 200 else []:
+        r.raise_for_status()
+        for x in r.json().get("query", {}).get("exturlusage", []):
             for post in slugs_in(x["url"], host, prefix):
                 out.append({"post": post, "source": "Wikipedia", "where": x["title"],
                             "url": "https://en.wikipedia.org/wiki/" + x["title"].replace(" ", "_")})
@@ -226,7 +232,7 @@ def main():
     self_owners = {o.lower() for o in cfg.get("self_owners", [])}
     h = gh_headers()
 
-    found = []
+    found, ok = [], set()
     for name, fn in [("GitHub code", lambda: github_code(host, prefix, self_owners, h)),
                      ("GitHub issues", lambda: github_issues(host, prefix, self_owners, h)),
                      ("Hacker News", lambda: hacker_news(host, prefix)),
@@ -234,33 +240,40 @@ def main():
                      ("Referring sites", lambda: located_referrers(host))]:
         try:
             res = fn()
+            ok.add(name)
+            for m in res:
+                m["scan"] = name
         except Exception as e:  # one failing source should not stop the rest
             print(f"  ! {name}: {e}", file=sys.stderr)
             res = []
         print(f"- {name}: {len(res)}")
         found += res
 
-    prev = sorted(p for p in OUT.glob("*.json") if p.stem < TODAY) if OUT.exists() else []
-    first_seen = {}
-    if prev:
-        for m in json.loads(prev[-1].read_text())["mentions"]:
-            first_seen[(m["post"], m["url"])] = m["first_seen"]
+    prev_files = sorted(p for p in OUT.glob("*.json") if p.stem < TODAY) if OUT.exists() else []
+    prev = json.loads(prev_files[-1].read_text()) if prev_files else {"mentions": []}
+    # Sources that have completed a scan before. Results from a source's first
+    # successful scan are "baseline" (already linking), not new this week.
+    seen_sources = set(prev.get("sources_seen", []))
+    old = {(m["post"], m["url"]): m for m in prev["mentions"]}
 
     uniq = {}
     for m in found:
         k = (m["post"], m["url"])
-        m["first_seen"] = first_seen.get(k, TODAY)
+        if k in old:
+            m["first_seen"], m["kind"] = old[k]["first_seen"], old[k].get("kind", "baseline")
+        else:
+            m["first_seen"] = TODAY
+            m["kind"] = "new" if m["scan"] in seen_sources else "baseline"
         uniq.setdefault(k, m)
-    # Keep mentions seen before even if a search misses them this week.
-    if prev:
-        for m in json.loads(prev[-1].read_text())["mentions"]:
-            uniq.setdefault((m["post"], m["url"]), m)
+    for k, m in old.items():  # keep earlier mentions even if a search misses them this week
+        uniq.setdefault(k, m)
 
     mentions = sorted(uniq.values(), key=lambda m: (m["post"], m["source"], m["url"]))
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{TODAY}.json").write_text(json.dumps(
-        {"date": TODAY, "baseline": not prev, "mentions": mentions}, indent=2))
-    new = sum(m["first_seen"] == TODAY for m in mentions) if prev else 0
+        {"date": TODAY, "sources_ok": sorted(ok), "sources_seen": sorted(seen_sources | ok),
+         "mentions": mentions}, indent=2))
+    new = sum(m["first_seen"] == TODAY and m["kind"] == "new" for m in mentions)
     print(f"Wrote data/mentions/{TODAY}.json: {len(mentions)} mentions, {new} new")
 
 
