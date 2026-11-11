@@ -1,13 +1,26 @@
 {
   "date": "2026-11-11",
-  "baseline": true,
+  "sources_ok": [
+    "GitHub issues",
+    "Hacker News",
+    "Referring sites",
+    "Wikipedia"
+  ],
+  "sources_seen": [
+    "GitHub issues",
+    "Hacker News",
+    "Referring sites",
+    "Wikipedia"
+  ],
   "mentions": [
     {
       "post": "/research/goodvibes-on-md",
       "source": "Referring site",
       "url": "https://fraserlab.com/2026/10/26/Crystal-Vibrations-in-MD/",
       "where": "fraserlab.com",
-      "first_seen": "2026-11-11"
+      "scan": "Referring sites",
+      "first_seen": "2026-11-11",
+      "kind": "baseline"
     }
   ]
 }
