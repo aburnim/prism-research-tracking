@@ -50,3 +50,5 @@ blog:
   feed: https://prismscience.org/feed.xml
   path_prefix: /research/
   umami_website_id: 822bdfd6-94a0-43d3-a6d1-0570197738a9
+  # GitHub owners whose links count as our own (not mentions).
+  self_owners: [prism-science, diff-use, aburnim, Astera-org]

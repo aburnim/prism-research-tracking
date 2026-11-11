@@ -34,6 +34,12 @@ jobs:
           UMAMI_API_KEY: ${{ secrets.UMAMI_API_KEY }}
         run: python blog.py
 
+      - name: Blog link mentions (GitHub, Hacker News, Wikipedia, referring sites)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python mentions.py
+
       - name: Build digest
         id: digest
         run: echo "path=$(python digest.py)" >> "$GITHUB_OUTPUT"
