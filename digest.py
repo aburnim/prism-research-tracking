@@ -5,6 +5,8 @@ Reads data/snapshots/*.json, writes data/digests/<date>.md, prints the path.
 Usage: python digest.py [--days 7]
 """
 import argparse
+import html
+import re
 import datetime as dt
 import json
 from pathlib import Path
@@ -77,20 +79,72 @@ def find_link(src, post_url):
     }.get(src, None if src.startswith(("utm:", "search")) or "." not in src else f"https://{src}")
 
 
+def mentions_section(m, b):
+    """Pages that link to Prism posts, one line per page."""
+    site = next(iter(b["posts"].values()))["url"].split("/research/")[0] if b["posts"] else ""
+    cache = {}
+
+    def title(post):
+        t = b["posts"].get(post, {}).get("title")
+        if t and t != post:
+            return t
+        if post not in cache:  # older post not in the feed: read its page title
+            try:
+                html_ = requests.get(site + post, timeout=20, headers={"User-Agent": "Mozilla/5.0"}).text
+                mt = re.search(r'<meta property="og:title" content="([^"]+)"', html_)
+                cache[post] = html.unescape(mt[1]) if mt else post
+            except requests.RequestException:
+                cache[post] = post
+        return cache[post]
+
+    items = m["mentions"] if m["baseline"] else [x for x in m["mentions"] if x["first_seen"] == m["date"]]
+    pages = {}
+    for x in items:
+        key = x.get("page") or x["url"]  # the live page if known, else the source file
+        g = pages.setdefault(key, {"where": x["where"], "source": x["source"], "files": set(), "posts": []})
+        if x.get("page") and x["url"] != key:
+            g["files"].add(x["url"])
+        if x["post"] not in g["posts"]:
+            g["posts"].append(x["post"])
+    head = (f"Pages linking to Prism posts (first scan: {len(pages)} pages found)" if m["baseline"]
+            else "New pages linking to Prism posts")
+    L = [head]
+    if not pages:
+        L.append(f"- None this week ({len({x.get('page') or x['url'] for x in m['mentions']})} known in total).")
+    for url, g in sorted(pages.items(), key=lambda kv: -len(kv[1]["posts"])):
+        src = "".join(f" ([source]({f}))" for f in sorted(g["files"]))
+        if len(g["posts"]) > 5:
+            what = f"{len(g['posts'])} posts"
+        else:
+            what = ", ".join(f"[{title(p)}]({site}{p})" if p != "?" else "a Prism post" for p in g["posts"])
+        label = g["where"] if url.startswith("https://github.com/") else url.split("//", 1)[1].rstrip("/")
+        L.append(f"- [{label}]({url}){src} ({g['source']}): links {what}")
+    return L + [""]
+
+
 def blog_section(today):
     path = ROOT / "data" / "blog" / f"{today}.json"
     if not path.exists():
         return []
     b = json.loads(path.read_text())
+    mpath = ROOT / "data" / "mentions" / f"{today}.json"
+    m = json.loads(mpath.read_text()) if mpath.exists() else None
+    located = {(x["post"], x["where"]): x["url"] for x in (m or {}).get("mentions", [])
+               if x["source"] == "Referring site"}
     L = ["BLOG POSTS (prismscience.org/research)",
-         f"Whole site, last 7 days: {b['site']['pageviews']} page views, {b['site']['visitors']} visitors", "",
-         "New referring sites (first time this site sent visitors to the post)"]
+         f"Whole site, last 7 days: {b['site']['pageviews']} page views, {b['site']['visitors']} visitors", ""]
+    if m:
+        L += mentions_section(m, b)
+    L.append("New referring sites (first time this site sent visitors to the post)")
     new = [(p, s) for p in b["posts"].values() for s in p["new_referrers"]]
     if not new:
         L.append("- None this week.")
     for p, s in new:
         r = p["referrers"][s]
         links = [f"[{u}]({u})" for u in r["urls"]]
+        post_path = "/" + p["url"].split("/", 3)[3]
+        if not links and (post_path, s) in located:
+            links = [f"[linking page]({located[(post_path, s)]})"]
         if not links and (fl := find_link(s, p["url"])):
             links = [f"[{s if fl == f'https://{s}' else 'find the post'}]({fl})"]
         L.append(f"- [{p['title']}]({p['url']}): **{s}**, {r['count']} visit{'s' if r['count'] != 1 else ''}"

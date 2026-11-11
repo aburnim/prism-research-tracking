@@ -69,6 +69,18 @@ GitHub calls use `GITHUB_TOKEN` if set, otherwise `gh auth token`.
 - **Links**: the exact referring page when the browser sends it. For LinkedIn, X, Bluesky, Reddit, and Hacker News, the digest links a search that finds the post linking to you.
 - Search engines are grouped as `search`. `utm_source` tags on shared links show up as `utm:<source>`.
 
+`python mentions.py` (run after `blog.py`) finds pages that link to a post, and gives the exact link to each. It writes `data/mentions/YYYY-MM-DD.json`.
+
+| Source | What it finds |
+|---|---|
+| GitHub code search | READMEs, notebooks, and lab websites hosted on GitHub. For GitHub Pages sites, it links the live page too. |
+| GitHub issues and PRs | Discussions that link a post |
+| Hacker News | Stories and comments |
+| Wikipedia | Articles citing a post as an external link |
+| Referring sites | For each new Umami referrer, scans that site's sitemap for the page that links to the post |
+
+A mention is **new** the week it is first found. The first run lists everything found as a baseline. Links from the GitHub owners in `self_owners` (Prism's own accounts) are ignored.
+
 The settings live in the `blog:` block of `works.yml`. Store the key as the `UMAMI_API_KEY` repository secret, and locally in the macOS Keychain:
 
 ```zsh
