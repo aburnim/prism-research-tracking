@@ -97,28 +97,39 @@ def mentions_section(m, b):
                 cache[post] = post
         return cache[post]
 
-    items = m["mentions"] if m["baseline"] else [x for x in m["mentions"] if x["first_seen"] == m["date"]]
-    pages = {}
-    for x in items:
-        key = x.get("page") or x["url"]  # the live page if known, else the source file
-        g = pages.setdefault(key, {"where": x["where"], "source": x["source"], "files": set(), "posts": []})
-        if x.get("page") and x["url"] != key:
-            g["files"].add(x["url"])
-        if x["post"] not in g["posts"]:
-            g["posts"].append(x["post"])
-    head = (f"Pages linking to Prism posts (first scan: {len(pages)} pages found)" if m["baseline"]
-            else "New pages linking to Prism posts")
-    L = [head]
-    if not pages:
-        L.append(f"- None this week ({len({x.get('page') or x['url'] for x in m['mentions']})} known in total).")
-    for url, g in sorted(pages.items(), key=lambda kv: -len(kv[1]["posts"])):
-        src = "".join(f" ([source]({f}))" for f in sorted(g["files"]))
-        if len(g["posts"]) > 5:
-            what = f"{len(g['posts'])} posts"
-        else:
-            what = ", ".join(f"[{title(p)}]({site}{p})" if p != "?" else "a Prism post" for p in g["posts"])
-        label = g["where"] if url.startswith("https://github.com/") else url.split("//", 1)[1].rstrip("/")
-        L.append(f"- [{label}]({url}){src} ({g['source']}): links {what}")
+    def group(items):
+        pages = {}
+        for x in items:
+            key = x.get("page") or x["url"]  # the live page if known, else the source file
+            g = pages.setdefault(key, {"where": x["where"], "source": x["source"], "files": set(), "posts": []})
+            if x.get("page") and x["url"] != key:
+                g["files"].add(x["url"])
+            if x["post"] not in g["posts"]:
+                g["posts"].append(x["post"])
+        return pages
+
+    def lines(pages):
+        out = []
+        for url, g in sorted(pages.items(), key=lambda kv: -len(kv[1]["posts"])):
+            src = "".join(f" ([source]({f}))" for f in sorted(g["files"]))
+            what = (f"{len(g['posts'])} posts" if len(g["posts"]) > 5 else
+                    ", ".join(f"[{title(p)}]({site}{p})" if p != "?" else "a Prism post" for p in g["posts"]))
+            label = g["where"] if url.startswith("https://github.com/") else url.split("//", 1)[1].rstrip("/")
+            out.append(f"- [{label}]({url}){src} ({g['source']}): links {what}")
+        return out
+
+    this_week = [x for x in m["mentions"] if x["first_seen"] == m["date"]]
+    new = group([x for x in this_week if x.get("kind") == "new"])
+    first = group([x for x in this_week if x.get("kind") != "new"])
+    total = len({x.get("page") or x["url"] for x in m["mentions"]})
+    L = ["New pages linking to Prism posts"]
+    L += lines(new) or [f"- None this week ({total} known in total)."]
+    if first:
+        L += ["", f"Already linking, found on a first scan ({len(first)} pages)"] + lines(first)
+    failed = sorted({"GitHub code", "GitHub issues", "Hacker News", "Wikipedia", "Referring sites"}
+                    - set(m.get("sources_ok", [])))
+    if failed:
+        L.append(f"- Not checked this week (source unavailable): {', '.join(failed)}")
     return L + [""]
 
 

@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 14 * * 1"   # Mondays 14:00 UTC (6 or 7 am Pacific)
   workflow_dispatch:        # allow manual runs from the Actions tab
+    inputs:
+      open_issue:
+        description: "Open the digest issue (sends the email)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -53,6 +58,7 @@ jobs:
           git push
 
       - name: Open digest issue (GitHub emails the assignee)
+        if: github.event_name == 'schedule' || inputs.open_issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
