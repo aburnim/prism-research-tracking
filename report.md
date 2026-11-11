@@ -1,6 +1,6 @@
 # Prism research output report
 
-Snapshot: 2026-11-10
+Snapshot: 2026-11-11
 
 | Work | Ext. citations | Self citations | Zenodo unique views | GitHub stars | Zenodo unique downloads | GitHub forks | GitHub clones (14d) |
 |---|---|---|---|---|---|---|---|
@@ -16,9 +16,9 @@ Snapshot: 2026-11-10
   - external_citations: 0
   - self_citations: 3
   - datacite_citationCount: 3
-  - [self] 10.82153/hrpy-t681.2 references 10.82153/pff0-ck46 (datacite-related, 2026-10-21)
-  - [self] 10.82153/hrpy-t681 references 10.82153/pff0-ck46 (datacite-related, 2026-10-21)
-  - [self] 10.82153/hrpy-t681.1 references 10.82153/pff0-ck46 (datacite-related, 2026-10-21)
+  - [self] [10.82153/hrpy-t681.2](https://doi.org/10.82153/hrpy-t681.2) references 10.82153/pff0-ck46 (datacite-related, 2026-10-21)
+  - [self] [10.82153/hrpy-t681](https://doi.org/10.82153/hrpy-t681) references 10.82153/pff0-ck46 (datacite-related, 2026-10-21)
+  - [self] [10.82153/hrpy-t681.1](https://doi.org/10.82153/hrpy-t681.1) references 10.82153/pff0-ck46 (datacite-related, 2026-10-21)
 - **Engagement**
   - datacite_views: 0
   - zenodo_unique_views: 340
@@ -109,9 +109,9 @@ Snapshot: 2026-11-10
   - external_citations: 0
   - self_citations: 3
   - datacite_citationCount: 3
-  - [self] 10.82153/hrpy-t681.2 references 10.82153/jkxj-tw08 (datacite-related, 2026-10-21)
-  - [self] 10.82153/hrpy-t681 references 10.82153/jkxj-tw08 (datacite-related, 2026-10-21)
-  - [self] 10.82153/hrpy-t681.1 references 10.82153/jkxj-tw08 (datacite-related, 2026-10-21)
+  - [self] [10.82153/hrpy-t681.2](https://doi.org/10.82153/hrpy-t681.2) references 10.82153/jkxj-tw08 (datacite-related, 2026-10-21)
+  - [self] [10.82153/hrpy-t681](https://doi.org/10.82153/hrpy-t681) references 10.82153/jkxj-tw08 (datacite-related, 2026-10-21)
+  - [self] [10.82153/hrpy-t681.1](https://doi.org/10.82153/hrpy-t681.1) references 10.82153/jkxj-tw08 (datacite-related, 2026-10-21)
 - **Engagement**
   - datacite_views: 0
   - zenodo_unique_views: 242
