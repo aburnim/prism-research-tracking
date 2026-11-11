@@ -59,6 +59,22 @@ GitHub calls use `GITHUB_TOKEN` if set, otherwise `gh auth token`.
 | Reuse | Unique downloads (all versions) | Zenodo REST |
 | Reuse | Forks, clones (14 day), release downloads | GitHub REST |
 
+### Blog posts
+
+`python blog.py` (needs `UMAMI_API_KEY`) tracks the posts at [prismscience.org/research](https://prismscience.org/research) using the site's Umami analytics. It writes `data/blog/YYYY-MM-DD.json`.
+
+- **Posts**: read from the site's RSS feed, plus any `/research/` page with views.
+- **Engagement**: page views and unique visitors per post over the last 7 days.
+- **Mentions**: referring sites per post. A site is flagged **new** the first time it sends visitors to that post. The first run backfills referrer history from when analytics started (2026-09-01).
+- **Links**: the exact referring page when the browser sends it. For LinkedIn, X, Bluesky, Reddit, and Hacker News, the digest links a search that finds the post linking to you.
+- Search engines are grouped as `search`. `utm_source` tags on shared links show up as `utm:<source>`.
+
+The settings live in the `blog:` block of `works.yml`. Store the key as the `UMAMI_API_KEY` repository secret, and locally in the macOS Keychain:
+
+```zsh
+export UMAMI_API_KEY=$(security find-generic-password -s umami-api-key -w)
+```
+
 The report also lists **metadata gaps**: outputs tracked here that are missing from the publication's DataCite related identifiers.
 
 ## Caveats

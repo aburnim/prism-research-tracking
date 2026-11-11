@@ -43,3 +43,10 @@ works:
       - prism-science/synthetic_sampleworks
     zenodo:
       - 10.5281/zenodo.20584988   # design doc, code archive, and output results
+
+# Blog posts: views and referring sites from Umami (needs UMAMI_API_KEY).
+blog:
+  site: https://prismscience.org
+  feed: https://prismscience.org/feed.xml
+  path_prefix: /research/
+  umami_website_id: 822bdfd6-94a0-43d3-a6d1-0570197738a9

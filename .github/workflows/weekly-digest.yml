@@ -28,6 +28,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.TRACKER_TOKEN || github.token }}
         run: python track.py
 
+      - name: Blog snapshot (Umami views and referrers)
+        continue-on-error: true   # a Umami outage should not stop the digest
+        env:
+          UMAMI_API_KEY: ${{ secrets.UMAMI_API_KEY }}
+        run: python blog.py
+
       - name: Build digest
         id: digest
         run: echo "path=$(python digest.py)" >> "$GITHUB_OUTPUT"
