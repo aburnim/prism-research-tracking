@@ -1,0 +1,371 @@
+{
+  "date": "2026-11-16",
+  "works": [
+    {
+      "id": "qfit-at-scale",
+      "doi": "10.82153/pff0-ck46",
+      "title": "Recovering Conformational Heterogeneity from the Protein Data Bank at Scale",
+      "url": "https://thestacks.org/publications/qfit-at-scale",
+      "versions": [
+        "10.82153/fjj4-gv26"
+      ],
+      "mentions": {
+        "external_citations": 0,
+        "self_citations": 3,
+        "datacite_citationCount": 3,
+        "items": [
+          {
+            "work": "10.82153/hrpy-t681.2",
+            "rel": "references",
+            "source": "datacite-related",
+            "target": "10.82153/pff0-ck46",
+            "date": "2026-10-21",
+            "self": true
+          },
+          {
+            "work": "10.82153/hrpy-t681",
+            "rel": "references",
+            "source": "datacite-related",
+            "target": "10.82153/pff0-ck46",
+            "date": "2026-10-21",
+            "self": true
+          },
+          {
+            "work": "10.82153/hrpy-t681.1",
+            "rel": "references",
+            "source": "datacite-related",
+            "target": "10.82153/pff0-ck46",
+            "date": "2026-10-21",
+            "self": true
+          }
+        ]
+      },
+      "engagement": {
+        "datacite_views": 0,
+        "zenodo_unique_views": 358,
+        "github_stars": 61,
+        "github_watchers": 14,
+        "github_views_14d": null
+      },
+      "reuse": {
+        "external_data_software_citations": 0,
+        "datacite_downloads": 0,
+        "zenodo_unique_downloads": 101,
+        "github_forks": 17,
+        "github_clones_14d": null,
+        "github_release_downloads": 0,
+        "items": []
+      },
+      "zenodo": [
+        {
+          "concept_doi": "10.5281/zenodo.20801852",
+          "latest_doi": "10.5281/zenodo.20801853",
+          "title": "qFit Multiconformer PDB Models",
+          "type": "dataset",
+          "views": 398,
+          "unique_views": 358,
+          "downloads": 161,
+          "unique_downloads": 101
+        }
+      ],
+      "github": [
+        {
+          "repo": "ExcitedStates/qfit-3.0",
+          "stars": 61,
+          "forks": 17,
+          "watchers": 14,
+          "open_issues": 43,
+          "release_downloads": 0,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        }
+      ],
+      "metadata_gaps": []
+    },
+    {
+      "id": "mac1-east-west",
+      "doi": "10.82153/hrpy-t681",
+      "title": "Iterating diffuse scattering protocols in parallel leads to reproducible, high-quality data from Mac1",
+      "url": "https://thestacks.org/publications/diffuse-scattering-east-west",
+      "versions": [
+        "10.82153/hrpy-t681.1",
+        "10.82153/hrpy-t681.2"
+      ],
+      "mentions": {
+        "external_citations": 0,
+        "self_citations": 0,
+        "datacite_citationCount": 0,
+        "items": []
+      },
+      "engagement": {
+        "datacite_views": 0,
+        "zenodo_unique_views": 328,
+        "github_stars": 2,
+        "github_watchers": 0,
+        "github_views_14d": null
+      },
+      "reuse": {
+        "external_data_software_citations": 0,
+        "datacite_downloads": 0,
+        "zenodo_unique_downloads": 39,
+        "github_forks": 0,
+        "github_clones_14d": null,
+        "github_release_downloads": 0,
+        "items": []
+      },
+      "zenodo": [
+        {
+          "concept_doi": "10.5281/zenodo.23487401",
+          "latest_doi": "10.5281/zenodo.23487402",
+          "title": "prism-science/diffuse-analysis-mac1-east-west: v0.1.0",
+          "type": "software",
+          "views": 26,
+          "unique_views": 26,
+          "downloads": 1,
+          "unique_downloads": 1
+        },
+        {
+          "concept_doi": "10.5281/zenodo.23487517",
+          "latest_doi": "10.5281/zenodo.23487518",
+          "title": "prism-science/diffuse-processing-mac1-east-west: v0.1.0",
+          "type": "software",
+          "views": 26,
+          "unique_views": 26,
+          "downloads": 1,
+          "unique_downloads": 1
+        },
+        {
+          "concept_doi": "10.5281/zenodo.23487904",
+          "latest_doi": "10.5281/zenodo.23487905",
+          "title": "prism-science/diffuse-data-pub-mac1-east-west: v0.1.0",
+          "type": "software",
+          "views": 31,
+          "unique_views": 31,
+          "downloads": 4,
+          "unique_downloads": 4
+        },
+        {
+          "concept_doi": "10.5281/zenodo.23487927",
+          "latest_doi": "10.5281/zenodo.23487928",
+          "title": "prism-science/diffuse-data-pub-mac1-suboptimal: v0.1.0",
+          "type": "software",
+          "views": 24,
+          "unique_views": 24,
+          "downloads": 4,
+          "unique_downloads": 4
+        },
+        {
+          "concept_doi": "10.5281/zenodo.17351307",
+          "latest_doi": "10.5281/zenodo.21041517",
+          "title": "diff-use/logbook: June 29, 2026",
+          "type": "software",
+          "views": 233,
+          "unique_views": 221,
+          "downloads": 29,
+          "unique_downloads": 29
+        }
+      ],
+      "github": [
+        {
+          "repo": "prism-science/diffuse-analysis-mac1-east-west",
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 1,
+          "release_downloads": 0,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        },
+        {
+          "repo": "prism-science/diffuse-processing-mac1-east-west",
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "release_downloads": 0,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        },
+        {
+          "repo": "prism-science/diffuse-data-pub-mac1-east-west",
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "release_downloads": 0,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        },
+        {
+          "repo": "prism-science/diffuse-data-pub-mac1-suboptimal",
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "release_downloads": 0,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        },
+        {
+          "repo": "prism-science/logbook",
+          "stars": 2,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 2,
+          "release_downloads": 0,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        }
+      ],
+      "metadata_gaps": [
+        "prism-science/logbook",
+        "10.5281/zenodo.23487401",
+        "10.5281/zenodo.23487517",
+        "10.5281/zenodo.23487904",
+        "10.5281/zenodo.23487927",
+        "10.5281/zenodo.17351307"
+      ]
+    },
+    {
+      "id": "bulk-solvent",
+      "doi": "10.82153/2me0-hd96",
+      "title": "Supplying a user-defined bulk solvent map for refinement",
+      "url": "https://thestacks.org/publications/method-bulksolvent",
+      "versions": [
+        "10.82153/5rp6-4304"
+      ],
+      "mentions": {
+        "external_citations": 0,
+        "self_citations": 0,
+        "datacite_citationCount": 0,
+        "items": []
+      },
+      "engagement": {
+        "datacite_views": 0,
+        "zenodo_unique_views": null,
+        "github_stars": 0,
+        "github_watchers": 0,
+        "github_views_14d": null
+      },
+      "reuse": {
+        "external_data_software_citations": 0,
+        "datacite_downloads": 0,
+        "zenodo_unique_downloads": null,
+        "github_forks": 0,
+        "github_clones_14d": null,
+        "github_release_downloads": 0,
+        "items": []
+      },
+      "zenodo": [],
+      "github": [
+        {
+          "repo": "jmholton/phenix_user_solvent",
+          "stars": 0,
+          "forks": 0,
+          "watchers": 0,
+          "open_issues": 0,
+          "release_downloads": 0,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        }
+      ],
+      "metadata_gaps": [
+        "jmholton/phenix_user_solvent"
+      ]
+    },
+    {
+      "id": "sampleworks",
+      "doi": "10.82153/jkxj-tw08",
+      "title": "sampleworks: A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
+      "url": "https://thestacks.org/publications/sampleworks-release",
+      "versions": [
+        "10.82153/ettm-xg90",
+        "10.82153/nptr-qp17",
+        "10.82153/jkxj-tw08.3"
+      ],
+      "mentions": {
+        "external_citations": 0,
+        "self_citations": 3,
+        "datacite_citationCount": 3,
+        "items": [
+          {
+            "work": "10.82153/hrpy-t681.2",
+            "rel": "references",
+            "source": "datacite-related",
+            "target": "10.82153/jkxj-tw08",
+            "date": "2026-10-21",
+            "self": true
+          },
+          {
+            "work": "10.82153/hrpy-t681",
+            "rel": "references",
+            "source": "datacite-related",
+            "target": "10.82153/jkxj-tw08",
+            "date": "2026-10-21",
+            "self": true
+          },
+          {
+            "work": "10.82153/hrpy-t681.1",
+            "rel": "references",
+            "source": "datacite-related",
+            "target": "10.82153/jkxj-tw08",
+            "date": "2026-10-21",
+            "self": true
+          }
+        ]
+      },
+      "engagement": {
+        "datacite_views": 0,
+        "zenodo_unique_views": 252,
+        "github_stars": 31,
+        "github_watchers": 1,
+        "github_views_14d": null
+      },
+      "reuse": {
+        "external_data_software_citations": 0,
+        "datacite_downloads": 0,
+        "zenodo_unique_downloads": 240,
+        "github_forks": 13,
+        "github_clones_14d": null,
+        "github_release_downloads": 88,
+        "items": []
+      },
+      "zenodo": [
+        {
+          "concept_doi": "10.5281/zenodo.20584988",
+          "latest_doi": "10.5281/zenodo.20584989",
+          "title": "sampleworks: design document, code repository archive, and output results supporting the Stacks pub",
+          "type": "publication",
+          "views": 267,
+          "unique_views": 252,
+          "downloads": 250,
+          "unique_downloads": 240
+        }
+      ],
+      "github": [
+        {
+          "repo": "prism-science/sampleworks",
+          "stars": 31,
+          "forks": 13,
+          "watchers": 1,
+          "open_issues": 83,
+          "release_downloads": 88,
+          "traffic_views_14d": null,
+          "traffic_clones_14d": null
+        },
+        {
+          "repo": "prism-science/sampleworks_datasets",
+          "error": 404
+        },
+        {
+          "repo": "prism-science/synthetic_sampleworks",
+          "error": 404
+        }
+      ],
+      "metadata_gaps": [
+        "prism-science/sampleworks_datasets",
+        "prism-science/synthetic_sampleworks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "date": "2026-11-16",
+  "sources_ok": [
+    "GitHub code",
+    "GitHub issues",
+    "Hacker News",
+    "Referring sites",
+    "Wikipedia"
+  ],
+  "sources_seen": [
+    "GitHub code",
+    "GitHub issues",
+    "Hacker News",
+    "Referring sites",
+    "Wikipedia"
+  ],
+  "mentions": [
+    {
+      "post": "/research/3-2-1-contact",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/allhands-january-2026",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/allhands-october-2025",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2025-11-10-DiffUSE-All-Hands-October-2025.md",
+      "page": "https://fraserlab.com/2025/11/10/DiffUSE-All-Hands-October-2025/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2025-11-10-DiffUSE-All-Hands-October-2025.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/bandicoot",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2026-07-17-BANDICOOT.md",
+      "page": "https://fraserlab.com/2026/07/17/BANDICOOT/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2026-07-17-BANDICOOT.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/bandicoot",
+      "source": "Referring site",
+      "url": "https://fraserlab.com/2026/07/17/BANDICOOT/",
+      "where": "fraserlab.com",
+      "scan": "Referring sites",
+      "first_seen": "2026-11-16",
+      "kind": "new"
+    },
+    {
+      "post": "/research/bandicoot-prism-blog-2",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2026-08-07-Heterogeneity-in-BANDICOOT.md",
+      "page": "https://fraserlab.com/2026/08/07/Heterogeneity-in-BANDICOOT/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2026-08-07-Heterogeneity-in-BANDICOOT.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/code-impact-predictions",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/davinci",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/diffuse-open-science-policies",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/diffuse-rotation",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2025-09-24-Taylors-Diffuse-Rotation.md",
+      "page": "https://fraserlab.com/2025/09/24/Taylors-Diffuse-Rotation/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2025-09-24-Taylors-Diffuse-Rotation.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/diffuse-rotation",
+      "source": "Referring site",
+      "url": "https://fraserlab.com/2025/09/24/Taylors-Diffuse-Rotation/",
+      "where": "fraserlab.com",
+      "scan": "Referring sites",
+      "first_seen": "2026-11-16",
+      "kind": "new"
+    },
+    {
+      "post": "/research/diffuse-shipping",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2025-09-10-Sample-Shipping.md",
+      "page": "https://fraserlab.com/2025/09/10/Sample-Shipping/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2025-09-10-Sample-Shipping.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/encoding",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/encoding-proposal",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/expanding-diffuse",
+      "source": "GitHub",
+      "url": "https://github.com/FamiliarAI/technology-atlas/blob/HEAD/atlas/core/CRX/CRX-04.json",
+      "page": null,
+      "where": "FamiliarAI/technology-atlas: atlas/core/CRX/CRX-04.json",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/expanding-diffuse",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/goodvibes",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/goodvibes-on-md",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2026-10-26-Crystal-Vibrations-in-MD.md",
+      "page": "https://fraserlab.com/2026/10/26/Crystal-Vibrations-in-MD/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2026-10-26-Crystal-Vibrations-in-MD.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/goodvibes-on-md",
+      "source": "Referring site",
+      "url": "https://fraserlab.com/2026/10/26/Crystal-Vibrations-in-MD/",
+      "where": "fraserlab.com",
+      "scan": "Referring sites",
+      "first_seen": "2026-11-11",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/in-the-cloud",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/jax-refine",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/jobs",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/katie-lu-summer-2026",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/lets-dance",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/ligands",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/mdx2",
+      "source": "GitHub",
+      "url": "https://github.com/ando-lab/mdx2/blob/HEAD/README.md",
+      "page": null,
+      "where": "ando-lab/mdx2: README.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/mdx2",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/mindful-of-the-md-model",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/mmcif-browser",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/mmcif-browser",
+      "source": "GitHub",
+      "url": "https://github.com/rtviii/rtviii.github.io/blob/HEAD/posts/heterogeneity-proposal/index.qmd",
+      "page": "https://rtviii.xyz/posts/heterogeneity-proposal/",
+      "where": "rtviii/rtviii.github.io: posts/heterogeneity-proposal/index.qmd",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/modeling",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/multi-to-ens",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/next-steps-macrodomain",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2025-09-09-Next-Steps-with-the-Macrodomain-Data.md",
+      "page": "https://fraserlab.com/2025/09/09/Next-Steps-with-the-Macrodomain-Data/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2025-09-09-Next-Steps-with-the-Macrodomain-Data.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/plug-benchmark",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/plug-benchmark",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2026-07-19-TTPD-16.md",
+      "page": "https://fraserlab.com/2026/07/19/TTPD-16/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2026-07-19-TTPD-16.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/prism-vision",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/qfitlatent",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/reproducibility-stack",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2026-08-31-Coffee-is-for-Closers.md",
+      "page": "https://fraserlab.com/2026/08/31/Coffee-is-for-Closers/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2026-08-31-Coffee-is-for-Closers.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/sampleworks",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/science-in-the-open",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/shake-it-up",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/taylor-roadmap",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2026-07-24-Is-it-all-just-the-lattice.md",
+      "page": "https://fraserlab.com/2026/07/24/Is-it-all-just-the-lattice/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2026-07-24-Is-it-all-just-the-lattice.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/ttpd-13",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/ttpd-14",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/ttpd-15",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/ttpd-16",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/ttpd-17",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/water-analysis",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/waterflow",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/wetfeet",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/windows",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_data/blog_mirror.yml",
+      "page": null,
+      "where": "fraser-lab/fraser-lab.github.io: _data/blog_mirror.yml",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/year-one-of-diffuse",
+      "source": "GitHub",
+      "url": "https://github.com/FamiliarAI/technology-atlas/blob/HEAD/atlas/core/CRX/CRX-04.json",
+      "page": null,
+      "where": "FamiliarAI/technology-atlas: atlas/core/CRX/CRX-04.json",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    },
+    {
+      "post": "/research/year-one-of-diffuse",
+      "source": "GitHub",
+      "url": "https://github.com/fraser-lab/fraser-lab.github.io/blob/HEAD/_posts/2026-09-01-A-Year-plus-of-DiffUSE.md",
+      "page": "https://fraserlab.com/2026/09/01/A-Year-plus-of-DiffUSE/",
+      "where": "fraser-lab/fraser-lab.github.io: _posts/2026-09-01-A-Year-plus-of-DiffUSE.md",
+      "scan": "GitHub code",
+      "first_seen": "2026-11-16",
+      "kind": "baseline"
+    }
+  ]
+}
