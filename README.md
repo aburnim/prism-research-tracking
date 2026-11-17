@@ -37,7 +37,7 @@ The workflow in [`.github/workflows/weekly-digest.yml`](.github/workflows/weekly
 
 1. Takes a snapshot and commits it to `data/`.
 2. Builds the digest.
-3. Opens a GitHub issue with the digest, assigned to the repo owner. GitHub emails it to the owner's notification address.
+3. Opens a GitHub issue with the digest. GitHub emails it to the owner, who watches the repo, at their notification address. The issue has no assignee, so there is only one email.
 
 Run it on demand from the **Actions** tab ("Run workflow").
 

@@ -57,12 +57,13 @@ jobs:
           git commit -m "Weekly snapshot $(date -u +%F)" || echo "No changes"
           git push
 
-      - name: Open digest issue (GitHub emails the assignee)
+      # GitHub emails repo watchers about the new issue. No assignee, so there
+      # is no second "you were assigned" email.
+      - name: Open digest issue (GitHub emails watchers)
         if: github.event_name == 'schedule' || inputs.open_issue
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh issue create \
             --title "Prism research digest: week ending $(date -u +%F)" \
-            --body-file "${{ steps.digest.outputs.path }}" \
-            --assignee "${{ github.repository_owner }}"
+            --body-file "${{ steps.digest.outputs.path }}"
