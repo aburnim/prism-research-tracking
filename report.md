@@ -1,13 +1,13 @@
 # Prism research output report
 
-Snapshot: 2026-11-24
+Snapshot: 2026-12-01
 
 | Work | Ext. citations | Self citations | Zenodo unique views | GitHub stars | Zenodo unique downloads | GitHub forks | GitHub clones (14d) |
 |---|---|---|---|---|---|---|---|
-| [qfit-at-scale](https://doi.org/10.82153/pff0-ck46) | 0 | 3 | 378 | 62 | 116 | 17 | n/a |
-| [mac1-east-west](https://doi.org/10.82153/hrpy-t681) | 0 | 0 | 344 | 2 | 40 | 0 | n/a |
+| [qfit-at-scale](https://doi.org/10.82153/pff0-ck46) | 0 | 3 | 393 | 62 | 122 | 17 | n/a |
+| [mac1-east-west](https://doi.org/10.82153/hrpy-t681) | 0 | 0 | 359 | 2 | 43 | 0 | n/a |
 | [bulk-solvent](https://doi.org/10.82153/2me0-hd96) | 0 | 0 | n/a | 0 | n/a | 0 | n/a |
-| [sampleworks](https://doi.org/10.82153/jkxj-tw08) | 0 | 3 | 266 | 32 | 246 | 14 | n/a |
+| [sampleworks](https://doi.org/10.82153/jkxj-tw08) | 0 | 3 | 276 | 32 | 279 | 13 | n/a |
 
 ## Recovering Conformational Heterogeneity from the Protein Data Bank at Scale
 
@@ -21,21 +21,21 @@ Snapshot: 2026-11-24
   - [self] [10.82153/hrpy-t681.1](https://doi.org/10.82153/hrpy-t681.1) references 10.82153/pff0-ck46 (datacite-related, 2026-10-21)
 - **Engagement**
   - datacite_views: 0
-  - zenodo_unique_views: 378
+  - zenodo_unique_views: 393
   - github_stars: 62
   - github_watchers: 14
   - github_views_14d: n/a
 - **Reuse**
   - external_data_software_citations: 0
   - datacite_downloads: 0
-  - zenodo_unique_downloads: 116
+  - zenodo_unique_downloads: 122
   - github_forks: 17
   - github_clones_14d: n/a
   - github_release_downloads: 0
 - **GitHub repos**
   - ExcitedStates/qfit-3.0: stars 62, forks 17, views 14d n/a, clones 14d n/a
 - **Zenodo records**
-  - qFit Multiconformer PDB Models: unique views 378, unique downloads 116
+  - qFit Multiconformer PDB Models: unique views 393, unique downloads 122
 
 ## Iterating diffuse scattering protocols in parallel leads to reproducible, high-quality data from Mac1
 
@@ -46,14 +46,14 @@ Snapshot: 2026-11-24
   - datacite_citationCount: 0
 - **Engagement**
   - datacite_views: 0
-  - zenodo_unique_views: 344
+  - zenodo_unique_views: 359
   - github_stars: 2
   - github_watchers: 0
   - github_views_14d: n/a
 - **Reuse**
   - external_data_software_citations: 0
   - datacite_downloads: 0
-  - zenodo_unique_downloads: 40
+  - zenodo_unique_downloads: 43
   - github_forks: 0
   - github_clones_14d: n/a
   - github_release_downloads: 0
@@ -64,11 +64,11 @@ Snapshot: 2026-11-24
   - prism-science/diffuse-data-pub-mac1-suboptimal: stars 0, forks 0, views 14d n/a, clones 14d n/a
   - prism-science/logbook: stars 2, forks 0, views 14d n/a, clones 14d n/a
 - **Zenodo records**
-  - prism-science/diffuse-analysis-mac1-east-west: v0.1.0: unique views 30, unique downloads 1
-  - prism-science/diffuse-processing-mac1-east-west: v0.1.0: unique views 28, unique downloads 1
-  - prism-science/diffuse-data-pub-mac1-east-west: v0.1.0: unique views 34, unique downloads 4
-  - prism-science/diffuse-data-pub-mac1-suboptimal: v0.1.0: unique views 27, unique downloads 4
-  - diff-use/logbook: June 29, 2026: unique views 225, unique downloads 30
+  - prism-science/diffuse-analysis-mac1-east-west: v0.1.0: unique views 33, unique downloads 1
+  - prism-science/diffuse-processing-mac1-east-west: v0.1.0: unique views 29, unique downloads 1
+  - prism-science/diffuse-data-pub-mac1-east-west: v0.1.0: unique views 35, unique downloads 4
+  - prism-science/diffuse-data-pub-mac1-suboptimal: v0.1.0: unique views 29, unique downloads 4
+  - diff-use/logbook: June 29, 2026: unique views 233, unique downloads 33
 - **Metadata gaps** (tracked here but not in the DOI's DataCite related identifiers)
   - prism-science/logbook
   - 10.5281/zenodo.23487401
@@ -114,23 +114,23 @@ Snapshot: 2026-11-24
   - [self] [10.82153/hrpy-t681.1](https://doi.org/10.82153/hrpy-t681.1) references 10.82153/jkxj-tw08 (datacite-related, 2026-10-21)
 - **Engagement**
   - datacite_views: 0
-  - zenodo_unique_views: 266
+  - zenodo_unique_views: 276
   - github_stars: 32
   - github_watchers: 1
   - github_views_14d: n/a
 - **Reuse**
   - external_data_software_citations: 0
   - datacite_downloads: 0
-  - zenodo_unique_downloads: 246
-  - github_forks: 14
+  - zenodo_unique_downloads: 279
+  - github_forks: 13
   - github_clones_14d: n/a
-  - github_release_downloads: 89
+  - github_release_downloads: 90
 - **GitHub repos**
-  - prism-science/sampleworks: stars 32, forks 14, views 14d n/a, clones 14d n/a
+  - prism-science/sampleworks: stars 32, forks 13, views 14d n/a, clones 14d n/a
   - prism-science/sampleworks_datasets: stars n/a, forks n/a, views 14d n/a, clones 14d n/a
   - prism-science/synthetic_sampleworks: stars n/a, forks n/a, views 14d n/a, clones 14d n/a
 - **Zenodo records**
-  - sampleworks: design document, code repository archive, and output results supporting the Stacks pub: unique views 266, unique downloads 246
+  - sampleworks: design document, code repository archive, and output results supporting the Stacks pub: unique views 276, unique downloads 279
 - **Metadata gaps** (tracked here but not in the DOI's DataCite related identifiers)
   - prism-science/sampleworks_datasets
   - prism-science/synthetic_sampleworks
