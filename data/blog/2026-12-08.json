@@ -1,0 +1,735 @@
+{
+  "date": "2026-12-08",
+  "window_days": 7,
+  "site": {
+    "pageviews": 943,
+    "visitors": 435
+  },
+  "posts": {
+    "/research/3-2-1-contact": {
+      "title": "3-2-1 Contact: Comparing MD simulations with diffuse data | Prism",
+      "url": "https://prismscience.org/research/3-2-1-contact",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": null,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/YmlvZW11Mi": {
+      "title": "Not Found | Prism",
+      "url": "https://prismscience.org/research/YmlvZW11Mi",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": null,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/allhands-january-2026": {
+      "title": "DiffUSE January 2026 Retreat: From Coast to Coast, Diffuse Scattering Reproduces",
+      "url": "https://prismscience.org/research/allhands-january-2026",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 2,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/allhands-october-2025": {
+      "title": "Quarterly All-Hands Meeting Summary | Prism",
+      "url": "https://prismscience.org/research/allhands-october-2025",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/bandicoot": {
+      "title": "BANDICOOT: Coot 0.9 That Runs on MacOS Tahoe",
+      "url": "https://prismscience.org/research/bandicoot",
+      "views": 3,
+      "visitors": 3,
+      "views_prev_week": 6,
+      "referrers": {
+        "fraserlab.com": {
+          "count": 2,
+          "urls": []
+        }
+      },
+      "new_referrers": []
+    },
+    "/research/bandicoot-for-linux": {
+      "title": "Escaping Containment: BANDICOOT for Linux",
+      "url": "https://prismscience.org/research/bandicoot-for-linux",
+      "views": 6,
+      "visitors": 4,
+      "views_prev_week": 3,
+      "referrers": {
+        "fraserlab.com": {
+          "count": 2,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "fraserlab.com"
+      ]
+    },
+    "/research/bandicoot-prism-blog-2": {
+      "title": "Displaying Conformational Heterogeneity in BANDICOOT",
+      "url": "https://prismscience.org/research/bandicoot-prism-blog-2",
+      "views": 2,
+      "visitors": 2,
+      "views_prev_week": 1,
+      "referrers": {
+        "search": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": []
+    },
+    "/research/bioemu2-sampleworks-first-impressions": {
+      "title": "First impressions of BioEmu2 in sampleworks",
+      "url": "https://prismscience.org/research/bioemu2-sampleworks-first-impressions",
+      "views": 118,
+      "visitors": 103,
+      "views_prev_week": null,
+      "referrers": {
+        "linkedin.com": {
+          "count": 46,
+          "urls": []
+        },
+        "x.com": {
+          "count": 21,
+          "urls": []
+        },
+        "fraserlab.com": {
+          "count": 3,
+          "urls": []
+        },
+        "slack.com": {
+          "count": 1,
+          "urls": []
+        },
+        "teams.public.onecdn.static.microsoft": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "linkedin.com",
+        "x.com",
+        "fraserlab.com",
+        "slack.com",
+        "teams.public.onecdn.static.microsoft"
+      ]
+    },
+    "/research/code-impact-predictions": {
+      "title": "How Silent Code Updates Can Alter Protein Predictions",
+      "url": "https://prismscience.org/research/code-impact-predictions",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/diffuse-open-science-policies": {
+      "title": "DiffUSE Open Science Policies and Guidelines",
+      "url": "https://prismscience.org/research/diffuse-open-science-policies",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/diffuse-rotation": {
+      "title": "Taylor's Diffuse Rotation | Prism",
+      "url": "https://prismscience.org/research/diffuse-rotation",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 1,
+      "referrers": {
+        "aocr.org": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "aocr.org"
+      ]
+    },
+    "/research/encoding-proposal": {
+      "title": "Encoding Heterogeneity in mmCIF Files",
+      "url": "https://prismscience.org/research/encoding-proposal",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/expanding-diffuse": {
+      "title": "Expanding The DiffUSE Project",
+      "url": "https://prismscience.org/research/expanding-diffuse",
+      "views": 3,
+      "visitors": 3,
+      "views_prev_week": 0,
+      "referrers": {
+        "utm:chatgpt.com": {
+          "count": 2,
+          "urls": []
+        }
+      },
+      "new_referrers": []
+    },
+    "/research/goodvibes": {
+      "title": "Modeling the contribution of harmonic lattice vibrations to the diffuse signal with GOODVIBES",
+      "url": "https://prismscience.org/research/goodvibes",
+      "views": 2,
+      "visitors": 2,
+      "views_prev_week": 2,
+      "referrers": {
+        "aocr.org": {
+          "count": 2,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "aocr.org"
+      ]
+    },
+    "/research/goodvibes-on-md": {
+      "title": "Crystal Vibrations in Molecular Dynamics",
+      "url": "https://prismscience.org/research/goodvibes-on-md",
+      "views": 5,
+      "visitors": 5,
+      "views_prev_week": 4,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/in-the-cloud": {
+      "title": "In the Cloud",
+      "url": "https://prismscience.org/research/in-the-cloud",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/katie-lu-summer-2026": {
+      "title": "Varying crystallization conditions to study lattice effects on diffuse scattering",
+      "url": "https://prismscience.org/research/katie-lu-summer-2026",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/lets-dance": {
+      "title": "Let's dance! | Prism",
+      "url": "https://prismscience.org/research/lets-dance",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": null,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/mdx2": {
+      "title": "Revealing hidden signals in raw X-ray crystallography data with mdx2",
+      "url": "https://prismscience.org/research/mdx2",
+      "views": 8,
+      "visitors": 5,
+      "views_prev_week": 1,
+      "referrers": {
+        "github.com": {
+          "count": 2,
+          "urls": []
+        },
+        "search": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": []
+    },
+    "/research/mindful-of-the-md-model": {
+      "title": "Don't just do something, sit there: Mindful of the MD Model",
+      "url": "https://prismscience.org/research/mindful-of-the-md-model",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 3,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/mmcif-browser": {
+      "title": "mmCIF Explorer and the Heterogeneity Proposal",
+      "url": "https://prismscience.org/research/mmcif-browser",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/multi-to-ens": {
+      "title": "Ensemble <-> Multiconformer Model Conversion | Prism",
+      "url": "https://prismscience.org/research/multi-to-ens",
+      "views": 2,
+      "visitors": 2,
+      "views_prev_week": null,
+      "referrers": {
+        "aocr.org": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "aocr.org"
+      ]
+    },
+    "/research/next-steps-macrodomain": {
+      "title": "Next Steps with the Macrodomain Data | Prism",
+      "url": "https://prismscience.org/research/next-steps-macrodomain",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": null,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/plug-benchmark": {
+      "title": "Introducing PLUG: A Compiler for Leakage-free Protein Function Benchmarking",
+      "url": "https://prismscience.org/research/plug-benchmark",
+      "views": 4,
+      "visitors": 4,
+      "views_prev_week": 2,
+      "referrers": {
+        "search": {
+          "count": 2,
+          "urls": []
+        },
+        "x.com": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": []
+    },
+    "/research/prism-vision": {
+      "title": "The Vision for Prism",
+      "url": "https://prismscience.org/research/prism-vision",
+      "views": 7,
+      "visitors": 6,
+      "views_prev_week": 7,
+      "referrers": {
+        "astera.org": {
+          "count": 4,
+          "urls": []
+        }
+      },
+      "new_referrers": []
+    },
+    "/research/qfitlatent": {
+      "title": "qFitLatent: Learning the Motions of Multiconformers",
+      "url": "https://prismscience.org/research/qfitlatent",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/reproducibility-stack": {
+      "title": "Coffee is for Closers: making Mac1 diffuse scattering reproducible",
+      "url": "https://prismscience.org/research/reproducibility-stack",
+      "views": 2,
+      "visitors": 2,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/sampleworks": {
+      "title": "To ensembles and beyond!",
+      "url": "https://prismscience.org/research/sampleworks",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/sampleworks-new-capabilities-for-structure-predictors": {
+      "title": "sampleworks: a framework for generating and improving biomolecular ensembles with AI protein structure predictors",
+      "url": "https://prismscience.org/research/sampleworks-new-capabilities-for-structure-predictors",
+      "views": 61,
+      "visitors": 52,
+      "views_prev_week": 11,
+      "referrers": {
+        "x.com": {
+          "count": 26,
+          "urls": []
+        },
+        "utm:linkedin": {
+          "count": 3,
+          "urls": []
+        },
+        "search": {
+          "count": 2,
+          "urls": []
+        },
+        "fraserlab.com": {
+          "count": 2,
+          "urls": []
+        },
+        "github.com": {
+          "count": 2,
+          "urls": []
+        },
+        "linkedin.com": {
+          "count": 1,
+          "urls": []
+        },
+        "utm:chatgpt.com": {
+          "count": 1,
+          "urls": []
+        },
+        "localhost": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "github.com",
+        "localhost"
+      ]
+    },
+    "/research/science-in-the-open": {
+      "title": "Open Development for Biomolecular Ensemble Generation",
+      "url": "https://prismscience.org/research/science-in-the-open",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/shake-it-up": {
+      "title": "Shake It Up!",
+      "url": "https://prismscience.org/research/shake-it-up",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/taylor-roadmap": {
+      "title": "Is it all just the lattice?",
+      "url": "https://prismscience.org/research/taylor-roadmap",
+      "views": 3,
+      "visitors": 3,
+      "views_prev_week": 1,
+      "referrers": {
+        "aocr.org": {
+          "count": 1,
+          "urls": []
+        },
+        "search": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "aocr.org"
+      ]
+    },
+    "/research/taylor-roadmap#footnote-1": {
+      "title": "Is it all just the lattice? | Prism",
+      "url": "https://prismscience.org/research/taylor-roadmap#footnote-1",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": null,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/ttpd-13": {
+      "title": "The Tortured Proteins Department, Episode 13",
+      "url": "https://prismscience.org/research/ttpd-13",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/ttpd-14": {
+      "title": "The Tortured Proteins Department, Episode 14",
+      "url": "https://prismscience.org/research/ttpd-14",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/ttpd-15": {
+      "title": "The Tortured Proteins Department, Episode 15",
+      "url": "https://prismscience.org/research/ttpd-15",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/ttpd-16": {
+      "title": "Cruel Kinase Summer, Episode 16",
+      "url": "https://prismscience.org/research/ttpd-16",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/ttpd-17": {
+      "title": "The Tortured Proteins Department, Episode 17",
+      "url": "https://prismscience.org/research/ttpd-17",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/ttpd-introducing-prism": {
+      "title": "The Tortured Proteins Department: Introducing Prism",
+      "url": "https://prismscience.org/research/ttpd-introducing-prism",
+      "views": 0,
+      "visitors": 0,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/ttpd-invisible-string": {
+      "title": "TTPD: Invisible String",
+      "url": "https://prismscience.org/research/ttpd-invisible-string",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 1,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/water-analysis": {
+      "title": "Water analysis",
+      "url": "https://prismscience.org/research/water-analysis",
+      "views": 2,
+      "visitors": 2,
+      "views_prev_week": 0,
+      "referrers": {
+        "aocr.org": {
+          "count": 1,
+          "urls": []
+        }
+      },
+      "new_referrers": [
+        "aocr.org"
+      ]
+    },
+    "/research/waterflow": {
+      "title": "WaterFlow: Predicting Ordered Water Molecule Positions on Protein Structures",
+      "url": "https://prismscience.org/research/waterflow",
+      "views": 1,
+      "visitors": 1,
+      "views_prev_week": 0,
+      "referrers": {},
+      "new_referrers": []
+    },
+    "/research/year-one-of-diffuse": {
+      "title": "A Year (plus) of DiffUSE",
+      "url": "https://prismscience.org/research/year-one-of-diffuse",
+      "views": 3,
+      "visitors": 3,
+      "views_prev_week": 2,
+      "referrers": {},
+      "new_referrers": []
+    }
+  },
+  "known_referrers": {
+    "/research/goodvibes-on-md": [
+      "bsky.app",
+      "fraserlab.com",
+      "l.instagram.com",
+      "linkedin.com",
+      "mail-archive.com",
+      "search",
+      "slack.com",
+      "x.com"
+    ],
+    "/research/code-impact-predictions": [
+      "linkedin.com",
+      "search",
+      "slack.com",
+      "x.com"
+    ],
+    "/research/plug-benchmark": [
+      "astera.org",
+      "asterainstitute.substack.com",
+      "bsky.app",
+      "linkedin.com",
+      "search",
+      "slack.com",
+      "x.com"
+    ],
+    "/research/qfitlatent": [
+      "search"
+    ],
+    "/research/allhands-january-2026": [
+      "astera.org",
+      "search",
+      "utm:substack"
+    ],
+    "/research/science-in-the-open": [
+      "search",
+      "utm:chatgpt.com"
+    ],
+    "/research/prism-vision": [
+      "astera.org",
+      "bsky.app",
+      "linkedin.com",
+      "search",
+      "substack.com",
+      "utm:substack"
+    ],
+    "/research/katie-lu-summer-2026": [
+      "bsky.app",
+      "linkedin.com",
+      "search",
+      "slack.com",
+      "x.com"
+    ],
+    "/research/waterflow": [
+      "search",
+      "utm:chatgpt.com"
+    ],
+    "/research/jax-refine": [
+      "linkedin.com"
+    ],
+    "/research/bandicoot": [
+      "fraserlab.com",
+      "search"
+    ],
+    "/research/expanding-diffuse": [
+      "search",
+      "utm:chatgpt.com"
+    ],
+    "/research/taylor-roadmap": [
+      "aocr.org",
+      "search"
+    ],
+    "/research/taylor-roadmap#footnote-ref-1": [],
+    "/research/taylor-roadmap#footnote-3": [],
+    "/research/taylor-roadmap#footnote-ref-3": [],
+    "/research/mindful-of-the-md-model": [
+      "search"
+    ],
+    "/research/diffuse-open-science-policies": [
+      "search",
+      "utm:substack"
+    ],
+    "/research/bandicoot-prism-blog-2": [
+      "bsky.app",
+      "fraserlab.com",
+      "search"
+    ],
+    "/research/ttpd-invisible-string": [
+      "linkedin.com",
+      "search",
+      "slack.com"
+    ],
+    "/research/test": [],
+    "/research/ttpd-introducing-prism": [
+      "astera.org",
+      "utm:chatgpt.com"
+    ],
+    "/research/year-one-of-diffuse": [
+      "diffuse.science",
+      "search",
+      "teams.public.onecdn.static.microsoft",
+      "utm:chatgpt.com",
+      "x.com"
+    ],
+    "/research/goodvibes": [
+      "aocr.org",
+      "diffuse.science",
+      "search",
+      "utm:chatgpt.com"
+    ],
+    "/research/mdx2": [
+      "github.com",
+      "search"
+    ],
+    "/research/mmcif-browser": [
+      "rtviii.xyz"
+    ],
+    "/research/ttpd-17": [],
+    "/research/ttpd-13": [],
+    "/research/reproducibility-stack": [],
+    "/research/next-steps-macrodomain": [],
+    "/research/water-analysis": [
+      "aocr.org"
+    ],
+    "/research/allhands-october-2025": [],
+    "/research/lets-dance": [],
+    "/research/in-the-cloud": [],
+    "/research/ttpd-14": [],
+    "/research/mdx2).": [
+      "search"
+    ],
+    "/research/diffuse-shipping": [],
+    "/research/diffuse-rotation": [
+      "aocr.org",
+      "diffuse.science",
+      "fraserlab.com",
+      "utm:chatgpt.com"
+    ],
+    "/research/sampleworks": [
+      "search"
+    ],
+    "/research/multi-to-ens": [
+      "aocr.org"
+    ],
+    "/research/3-2-1-contact": [],
+    "/research/encoding-proposal": [],
+    "/research/encoding": [],
+    "/research/jobs": [],
+    "/research/davinci": [],
+    "/research/formatting-guide": [],
+    "/research/shake-it-up": [],
+    "/research/a2F0aWUtbH": [],
+    "/research/windows": [],
+    "/research/wetfeet": [],
+    "/research/ttpd-16": [],
+    "/research/ttpd-15": [],
+    "/research/modeling": [
+      "search"
+    ],
+    "/research/ligands": [],
+    "/research/taylor-roadmap#footnote-ref-6": [],
+    "/research/bandicoot-for-linux": [
+      "bsky.app",
+      "fraserlab.com",
+      "search"
+    ],
+    "/research/sampleworks-new-capabilities-for-structure-predictors": [
+      "bsky.app",
+      "fraserlab.com",
+      "github.com",
+      "linkedin.com",
+      "localhost",
+      "search",
+      "utm:chatgpt.com",
+      "utm:linkedin",
+      "utm:slack",
+      "x.com"
+    ],
+    "/research/Z29vZHZpYm": [],
+    "/research/YmFuZGljb2": [],
+    "/research/c2FtcGxld2": [],
+    "/research/YmlvZW11Mi": [],
+    "/research/bioemu2-sampleworks-first-impressions": [
+      "fraserlab.com",
+      "linkedin.com",
+      "slack.com",
+      "teams.public.onecdn.static.microsoft",
+      "x.com"
+    ],
+    "/research/taylor-roadmap#footnote-1": []
+  }
+}
